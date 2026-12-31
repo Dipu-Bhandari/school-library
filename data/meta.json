@@ -1,23 +1,24 @@
 {
-  "updated": "2027-01-01",
-  "shelves": [
-    "Children & Youth",
-    "Adventure",
-    "Fairy Tales & Fables",
-    "Classic Fiction",
-    "Mystery",
-    "Science & Nature",
-    "Biography & History"
-  ],
-  "langs": [
-    "English",
-    "Hindi",
-    "Assamese",
-    "Bengali",
-    "Sanskrit",
-    "French",
-    "German",
-    "Spanish",
-    "Other"
-  ]
+    "updated":  "2027-01-01",
+    "shelves":  [
+                    "Children \u0026 Youth",
+                    "Adventure",
+                    "Fairy Tales \u0026 Fables",
+                    "Classic Fiction",
+                    "Mystery",
+                    "Science \u0026 Nature",
+                    "Biography \u0026 History"
+                ],
+    "langs":  [
+                  "English",
+                  "Hindi",
+                  "Assamese",
+                  "Bengali",
+                  "Sanskrit",
+                  "French",
+                  "German",
+                  "Spanish",
+                  "Other"
+              ],
+    "books":  62198
 }
